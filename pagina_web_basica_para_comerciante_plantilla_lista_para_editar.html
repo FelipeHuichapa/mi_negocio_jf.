@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mi Negocio — Catálogo y Contacto</title>
+  <meta name="description" content="Catálogo, horarios y contacto de un comercio local." />
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.4.14/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--brand:#0ea5e9} /* cambia el color de marca aquí */
+    body{font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji"}
+    .brand{color:var(--brand)}
+    .bg-brand{background:var(--brand)}
+    .ring-brand{--tw-ring-color:var(--brand)}
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <!-- Barra superior -->
+  <header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-gray-100">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2">
+        <div class="w-9 h-9 rounded-2xl bg-brand/10 flex items-center justify-center">
+          <span class="text-xl font-black brand">MN</span>
+        </div>
+        <span class="text-lg font-bold">Mi Negocio</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#productos" class="hover:text-sky-600">Productos</a>
+        <a href="#sobre" class="hover:text-sky-600">Quiénes somos</a>
+        <a href="#contacto" class="hover:text-sky-600">Contacto</a>
+        <a href="#horarios" class="hover:text-sky-600">Horarios</a>
+      </nav>
+      <a id="ctaHeader" href="#" class="bg-brand text-white rounded-xl px-4 py-2 text-sm font-semibold shadow hover:opacity-90" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-white">
+    <div class="max-w-6xl mx-auto px-4 py-12 grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h1 class="text-3xl md:text-4xl font-black leading-tight">Calidad local al mejor precio</h1>
+        <p class="mt-3 text-gray-600">Compra directa por WhatsApp o visítanos en tienda. Envíos locales y pago contra entrega.</p>
+        <div class="mt-5 flex gap-3">
+          <a id="ctaHero" href="#" class="bg-brand text-white rounded-xl px-5 py-3 font-semibold shadow hover:opacity-90" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+          <a href="#productos" class="px-5 py-3 rounded-xl border border-gray-200 hover:border-gray-300">Ver catálogo</a>
+        </div>
+      </div>
+      <div class="p-2">
+        <div class="aspect-[4/3] rounded-2xl bg-gray-100 shadow-inner grid place-content-center text-gray-400">
+          <span class="text-sm">Sustituye por una foto de tus productos</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Productos -->
+  <section id="productos" class="max-w-6xl mx-auto px-4 py-12">
+    <div class="flex items-end justify-between">
+      <h2 class="text-2xl font-bold">Productos destacados</h2>
+      <a href="#" class="text-sm hover:text-sky-700">Ver todo</a>
+    </div>
+    <div class="mt-6 grid sm:grid-cols-2 md:grid-cols-3 gap-5">
+      <!-- CARD -->
+      <article class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
+        <div class="aspect-[4/3] bg-gray-100"></div>
+        <div class="p-4">
+          <h3 class="font-semibold">Producto A</h3>
+          <p class="text-sm text-gray-600">Descripción breve del producto A.</p>
+          <div class="mt-3 flex items-center justify-between">
+            <span class="font-bold">$249 MXN</span>
+            <a data-producto="Producto A" data-precio="249" class="btn-wa inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-brand text-white text-sm font-semibold cursor-pointer">Pedir</a>
+          </div>
+        </div>
+      </article>
+      <!-- CARD -->
+      <article class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
+        <div class="aspect-[4/3] bg-gray-100"></div>
+        <div class="p-4">
+          <h3 class="font-semibold">Producto B</h3>
+          <p class="text-sm text-gray-600">Descripción breve del producto B.</p>
+          <div class="mt-3 flex items-center justify-between">
+            <span class="font-bold">$399 MXN</span>
+            <a data-producto="Producto B" data-precio="399" class="btn-wa inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-brand text-white text-sm font-semibold cursor-pointer">Pedir</a>
+          </div>
+        </div>
+      </article>
+      <!-- CARD -->
+      <article class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
+        <div class="aspect-[4/3] bg-gray-100"></div>
+        <div class="p-4">
+          <h3 class="font-semibold">Producto C</h3>
+          <p class="text-sm text-gray-600">Descripción breve del producto C.</p>
+          <div class="mt-3 flex items-center justify-between">
+            <span class="font-bold">$149 MXN</span>
+            <a data-producto="Producto C" data-precio="149" class="btn-wa inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-brand text-white text-sm font-semibold cursor-pointer">Pedir</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Sobre nosotros -->
+  <section id="sobre" class="bg-white border-y border-gray-100">
+    <div class="max-w-6xl mx-auto px-4 py-12 grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h2 class="text-2xl font-bold">Hecho por y para la comunidad</h2>
+        <p class="mt-3 text-gray-600">Somos un comercio local comprometido con la calidad y el servicio. Aceptamos pagos con tarjeta y transferencias. Facturamos.</p>
+        <ul class="mt-4 grid gap-2 text-sm text-gray-700">
+          <li>• Envíos locales en el día.</li>
+          <li>• Garantía de satisfacción.</li>
+          <li>• Atención personalizada.</li>
+        </ul>
+      </div>
+      <div class="p-2">
+        <div class="aspect-[4/3] rounded-2xl bg-gray-100 shadow-inner grid place-content-center text-gray-400">
+          <span class="text-sm">Agrega una foto de tu local o equipo</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Horarios -->
+  <section id="horarios" class="max-w-6xl mx-auto px-4 py-12">
+    <h2 class="text-2xl font-bold">Horarios</h2>
+    <div class="mt-4 grid sm:grid-cols-2 md:grid-cols-3 gap-4 text-sm">
+      <div class="bg-white rounded-2xl border border-gray-100 p-4">
+        <p class="font-semibold">Lunes a Viernes</p>
+        <p class="text-gray-600">9:00 – 19:00</p>
+      </div>
+      <div class="bg-white rounded-2xl border border-gray-100 p-4">
+        <p class="font-semibold">Sábado</p>
+        <p class="text-gray-600">10:00 – 15:00</p>
+      </div>
+      <div class="bg-white rounded-2xl border border-gray-100 p-4">
+        <p class="font-semibold">Domingo</p>
+        <p class="text-gray-600">Cerrado</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="bg-white border-t border-gray-100">
+    <div class="max-w-6xl mx-auto px-4 py-12 grid md:grid-cols-2 gap-8">
+      <div>
+        <h2 class="text-2xl font-bold">Contacto</h2>
+        <p class="mt-3 text-gray-600">Escríbenos por WhatsApp o visítanos en tienda.</p>
+        <div class="mt-4 grid gap-2 text-sm">
+          <p><strong>Teléfono:</strong> <a id="tel" href="#" class="text-sky-700">(###) ### ####</a></p>
+          <p><strong>Dirección:</strong> Calle Ejemplo 123, Col. Centro, Ciudad</p>
+          <p><strong>Correo:</strong> <a href="mailto:ventas@minegocio.mx" class="text-sky-700">ventas@minegocio.mx</a></p>
+        </div>
+        <div class="mt-5 flex gap-3">
+          <a id="ctaContacto" href="#" class="bg-brand text-white rounded-xl px-5 py-3 font-semibold shadow hover:opacity-90" target="_blank" rel="noopener">Enviar WhatsApp</a>
+          <a href="https://maps.google.com/?q=Calle%20Ejemplo%20123%20Col.%20Centro%20Ciudad" target="_blank" rel="noopener" class="px-5 py-3 rounded-xl border border-gray-200 hover:border-gray-300">Cómo llegar</a>
+        </div>
+      </div>
+      <form class="bg-gray-50 rounded-2xl p-6 border border-gray-200">
+        <h3 class="font-semibold">Envíanos un mensaje</h3>
+        <p class="text-sm text-gray-600">(Formulario sin backend; usa el botón de WhatsApp para contacto rápido.)</p>
+        <div class="mt-4 grid gap-3">
+          <input class="w-full rounded-xl border border-gray-300 px-3 py-2 focus:outline-none focus:ring-2 ring-brand" placeholder="Tu nombre" />
+          <input class="w-full rounded-xl border border-gray-300 px-3 py-2 focus:outline-none focus:ring-2 ring-brand" placeholder="Tu correo" />
+          <textarea class="w-full rounded-xl border border-gray-300 px-3 py-2 focus:outline-none focus:ring-2 ring-brand" rows="4" placeholder="Escribe tu mensaje"></textarea>
+          <button type="button" class="w-full bg-gray-300 text-gray-700 rounded-xl px-4 py-2 cursor-not-allowed">Enviar (próximamente)</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Pie -->
+  <footer class="border-t border-gray-200 py-8 text-sm">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-3">
+      <p>© <span id="anio"></span> Mi Negocio. Todos los derechos reservados.</p>
+      <div class="flex items-center gap-4">
+        <a href="#" class="hover:text-sky-700">Facebook</a>
+        <a href="#" class="hover:text-sky-700">Instagram</a>
+        <a href="#" class="hover:text-sky-700">Términos</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // === CONFIGURA AQUÍ TU WHATSAPP Y DATOS ===
+    const TELEFONO_E164 = '52XXXXXXXXXX'; // Reemplaza con tu número en formato E.164 (52MX + 10 dígitos)
+    const NOMBRE_NEGOCIO = 'Mi Negocio';
+
+    // Utilidades para construir links de WhatsApp
+    function waLink(texto){
+      const t = encodeURIComponent(texto);
+      return `https://wa.me/${TELEFONO_E164}?text=${t}`;
+    }
+
+    // CTAs globales
+    const textoBase = `Hola, me interesa comprar en ${NOMBRE_NEGOCIO}.`;
+    document.getElementById('ctaHeader').href = waLink(textoBase);
+    document.getElementById('ctaHero').href = waLink('Hola, quiero pedir un producto.');
+    document.getElementById('ctaContacto').href = waLink(textoBase);
+
+    // Botones "Pedir" en cards de producto
+    document.querySelectorAll('.btn-wa').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const p = btn.getAttribute('data-producto');
+        const precio = btn.getAttribute('data-precio');
+        const msg = `Hola, quiero *${p}* ($${precio} MXN). ¿Está disponible?`;
+        window.open(waLink(msg), '_blank');
+      });
+    });
+
+    // Teléfono clickable
+    const tel = document.getElementById('tel');
+    if (TELEFONO_E164 && tel){
+      const local = `(${TELEFONO_E164.slice(2,5)}) ${TELEFONO_E164.slice(5,8)} ${TELEFONO_E164.slice(8)}`;
+      tel.textContent = local;
+      tel.href = `tel:+${TELEFONO_E164}`;
+    }
+
+    // Año en el footer
+    document.getElementById('anio').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
